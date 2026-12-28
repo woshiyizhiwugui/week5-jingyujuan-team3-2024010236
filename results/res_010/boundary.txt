@@ -1,0 +1,13 @@
+=================================================================
+06 - BOUNDARY TESTS
+=================================================================
+Lower left origin      | Result: (0, 0)     | PASS
+Inside upper right     | Result: (60, 43)   | PASS
+Upper right boundary   | Result: None       | PASS
+Right boundary         | Result: None       | PASS
+Top boundary           | Result: None       | PASS
+Negative X overflow    | Result: None       | PASS
+Negative Y overflow    | Result: None       | PASS
+
+Passed tests: 7/7
+None means rejected before array access.

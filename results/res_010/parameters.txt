@@ -1,0 +1,22 @@
+============================================================
+04 - GRID PARAMETERS
+============================================================
+Student: Jing Yujuan
+Student ID: 2024010236
+Coordinate frame: base_link
+Total beams: 11
+Origin X range: [0.200000000, 0.200000000]
+Origin Y range: [0.100000000, 0.100000000]
+Hit X range: [-1.432993161, 3.546065215]
+Hit Y range: [-0.796575473, 2.549489743]
+Resolution: 0.10 m/cell
+Minimum margin: 0.50 m
+Map origin: (-2.00, -1.30)
+Map X range: [-2.00, 4.10)
+Map Y range: [-1.30, 3.10)
+Map width: 61 cells
+Map height: 44 cells
+Total cells: 2684
+X coordinate -> Column
+Y coordinate -> Row
+Array indexing: grid[row, column]

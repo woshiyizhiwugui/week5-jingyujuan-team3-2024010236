@@ -1,0 +1,8 @@
+Beams: 11
+Visits: 272
+Observed: 252
+Unknown: 2432
+Repeated visits: 20
+Free: 241
+Occupied: 11
+Total: 2684

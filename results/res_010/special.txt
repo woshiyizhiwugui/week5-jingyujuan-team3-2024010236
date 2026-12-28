@@ -1,0 +1,3 @@
+Same cell: one hit, L=0.85 PASS
+Cancelled: seen=True, L=0 PASS
+Unknown: seen=False, L=0 PASS
